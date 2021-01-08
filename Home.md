@@ -13,13 +13,9 @@ Answerable is a Python program that learns from your answers in Stack Overflow a
 This wiki contains the detailed documentation on each of the Answerable commands.
 
 - [save](/MiguelMJ/Answerable/wiki/save)
-
 - [summary](/MiguelMJ/Answerable/wiki/summary)
-
 - [tags](/MiguelMJ/Answerable/wiki/tags)
-
 - [answers](/MiguelMJ/Answerable/wiki/answers)
-
 - [recommend](/MiguelMJ/Answerable/wiki/recommend)
 
 Also, here's an explanation on where to find the information needed for the program to work with your relevant user information.
