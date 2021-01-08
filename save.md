@@ -12,10 +12,10 @@ Saves the user information to the `.config` file to be used in future executions
 
 ## Options
 
-| Option           | Description                              |
-| ---------------- | ---------------------------------------- |
-| `-u|--user ID`   | _Required_. <br />User ID.               |
-| `-t|--tags FILE` | _Optional_.<br /> Path of the tags file. |
+| Option                  | Description                              |
+| ----------------------- | ---------------------------------------- |
+| `-u ID` `--user ID`     | _Required_. <br />User ID.               |
+| `-t FILE` `--tags FILE` | _Optional_.<br /> Path of the tags file. |
 
 To see more information on the user ID and the tags file, see [where to get the user ID and the tags file](/MiguelMJ/Answerable/wiki/Getting_user_info)
 
