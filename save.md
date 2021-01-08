@@ -1,3 +1,7 @@
+- [Usage](#usage)
+- [Options](#options)
+- [Description](#description)
+
 ## Usage
 
 ```bash
