@@ -1,8 +1,8 @@
 ## User ID and tags
 
-Answerable needs your user ID to do this. You can optionally take into account your followed and ignored tags, to filter the recommendations. Th
+Answerable needs your user ID to make you recommendations. It can optionally take into account your followed and ignored tags, to filter the recommendations.
 
-### Where to get the user ID and tags file
+### Where to get the user ID and tags information
 
 You can find your **user ID** in the URL of your profile, that has the following form:
 
@@ -24,4 +24,6 @@ _This page is private_, so you must download its contents following this steps:
 
 3. Copy and paste in a new file in your system.
 
-   That will be the tags file.
+   That will be the tags file; you can pass its path as argument of the `-t` option.
+
+You can make Answerable store this information (so you can delete the tags file afterwards) using the [save command](/MiguelMJ/Answerable/wiki/save).

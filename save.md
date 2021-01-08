@@ -17,7 +17,7 @@ To see more information on the user ID and the tags file, see [where to get the 
 
 ## Description
 
-If you have not saved this information before, then each Answerable command will need you to introduce it every time. So by saving it, the program will detect the `.config` file and read the ID and tags from it.
+If you have not saved your user ID and/or tags information before, each Answerable command will need you to introduce it every time. By saving it, the program will detect the `.config` file and read the ID and tags from it.
 
-Keep in mind that the `.config` file is created in the current working directory, so you should execute it from the same place if you want to 
+Keep in mind that the `.config` file is created in the current working directory.
 
