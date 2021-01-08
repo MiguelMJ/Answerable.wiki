@@ -5,19 +5,25 @@
 ## Usage
 
 ```bash
-python answerable.py recommend [-l N] [-a] [-u ID [-t FILE]]
+python answerable.py recommend [--no-ansi] [-l N] [-a] [-u ID [-t FILE]]
 ```
 
-
+Prints recommendations from the feed based on your current answers.
 
 ## Options
 
-| Option                  | Description                               |
-| ----------------------- | ----------------------------------------- |
-| `-u ID` `--user ID`     | _Optional_ *.<br />User ID.               |
-| `-t FILE` `--tags FILE` | _Optional_ *.<br />Path of the tags file. |
+| Option                  | Description                                                  |
+| ----------------------- | ------------------------------------------------------------ |
+| `--no-ansi`             | Disable colors.                                              |
+| `-l N` `--limit N`      | Limit the number of answers recommended. If not present, the whole feel is shown. |
+| `-a` `--all`            | Don't use the user tags to filter the feed. If the tags are not saved nor specified with `-t`, this option has no effect. |
+| `-u ID` `--user ID`     | User ID. *                                                   |
+| `-t FILE` `--tags FILE` | Path of the tags file. *                                     |
 
 (*) _Required_ if you have not [saved](/MiguelMJ/Answerable/wiki/save) them yet. 
 
 ## Description
 
+Answerable gets the feed of the latest questions, determined by your tags (or their absence). Afterwards, it sorts the questions using an algorithm that weights them by the similarity of the text and the tags from the ones you've already answered, and displays them.
+
+The timestamp of the last feed retrieved is stored in `data/spider/feed`, and it's used in order to avoid redundant requests. For this reason, the second from two consecutive calls of this command will display nothing. In other words, each recommendation is unique and unrepeatable.
