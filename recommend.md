@@ -16,12 +16,14 @@ Prints recommendations from the feed based on your current answers.
 | ----------------------- | ------------------------------------------------------------ |
 | `--no-ansi`             | Disable colors.                                              |
 | `-f` `--force`          | Force reload of user data. Useful if you just answered a question. |
-| `-l N` `--limit N`      | Limit the number of answers recommended. If not present, the whole feel is shown. |
+| `-l N` `--limit N`      | Limit the number of answers recommended. If not present, the whole feed is shown. ** |
 | `-a` `--all`            | Don't use the user tags to filter the feed. If the tags are not saved nor specified with `-t`, this option has no effect. |
 | `-u ID` `--user ID`     | User ID. *                                                   |
 | `-t FILE` `--tags FILE` | Path of the tags file. *                                     |
 
-(*) _Required_ if you have not [saved](/MiguelMJ/Answerable/wiki/save) them yet. 
+(*) _Required_ if you have not [saved](/MiguelMJ/Answerable/wiki/save) them yet.
+
+(**) The RSS feed only seems to keep a maximum of 30 questions.
 
 ## Description
 
