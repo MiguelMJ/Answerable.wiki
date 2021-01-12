@@ -15,6 +15,7 @@ Prints recommendations from the feed based on your current answers.
 | Option                  | Description                                                  |
 | ----------------------- | ------------------------------------------------------------ |
 | `--no-ansi`             | Disable colors.                                              |
+| `-f` `--force`          | Force reload of user data. Useful if you just answered a question. |
 | `-l N` `--limit N`      | Limit the number of answers recommended. If not present, the whole feel is shown. |
 | `-a` `--all`            | Don't use the user tags to filter the feed. If the tags are not saved nor specified with `-t`, this option has no effect. |
 | `-u ID` `--user ID`     | User ID. *                                                   |
