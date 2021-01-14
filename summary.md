@@ -15,7 +15,7 @@ Prints a summary of the answers of the user, along with some statistics.
 | Option                  | Description                                                  |
 | ----------------------- | ------------------------------------------------------------ |
 | `--no-ansi`             | Disable colors.                                              |
-| `-f` `--force`          | Force reload of user data. Useful if you just answered a question. |
+| `-f`                    | Force reload of user data. Useful if you just answered a question. |
 | `-l N` `--limit N`      | Limit the number of items displayed per list. By default is 99. |
 | `-u ID` `--user ID`     | User ID. *                                                   |
 | `-t FILE` `--tags FILE` | Path of the tags file. *                                     |
