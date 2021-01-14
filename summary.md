@@ -5,7 +5,7 @@
 ## Usage
 
 ```bash
-python answerable.py summary [--no-ansi] [-f] [-l N] [-u ID [-t FILE]]
+python answerable.py [-v] [--no-ansi] summary [-f] [-l N] [-u ID [-t FILE]]
 ```
 
 Prints a summary of the answers of the user, along with some statistics.
@@ -14,6 +14,7 @@ Prints a summary of the answers of the user, along with some statistics.
 
 | Option                  | Description                                                  |
 | ----------------------- | ------------------------------------------------------------ |
+| `-v`                    | Verbose mode. Logs to stderr.                                |
 | `--no-ansi`             | Disable colors.                                              |
 | `-f`                    | Force reload of user data. Useful if you just answered a question. |
 | `-l N` `--limit N`      | Limit the number of items displayed per list. By default is 99. |

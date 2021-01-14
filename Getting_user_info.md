@@ -27,3 +27,9 @@ _This page is private_, so you must download its contents following this steps:
    That will be the tags file; you can pass its path as argument of the `-t` option.
 
 You can make Answerable store this information (so you can delete the tags file afterwards) using the [save command](/MiguelMJ/Answerable/wiki/save).
+
+## User answers
+
+With the user ID, the program gets your answers using the StackExchange API.
+
+For now, only a maximum of the last 500 answers are retrieved.

@@ -5,7 +5,7 @@
 ## Usage
 
 ```bash
-python answerable save -u ID [-t SOURCE-FILE]
+python answerable [-v] [--no-ansi] save -u ID [-t SOURCE-FILE]
 ```
 
 Saves the user information to the `.config` file to be used in future executions.
@@ -14,6 +14,8 @@ Saves the user information to the `.config` file to be used in future executions
 
 | Option                  | Description                              |
 | ----------------------- | ---------------------------------------- |
+| `-v`                    | Verbose mode. Logs to stderr.            |
+| `--no-ansi`             | Disable color.                           |
 | `-u ID` `--user ID`     | _Required_. <br />User ID.               |
 | `-t FILE` `--tags FILE` | _Optional_.<br /> Path of the tags file. |
 

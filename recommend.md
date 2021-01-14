@@ -5,7 +5,7 @@
 ## Usage
 
 ```bash
-python answerable.py recommend [--no-ansi] [-l N] [-a] [-u ID [-t FILE]]
+python answerable.py [-v] [--no-ansi] recommend [-f] [-F] [-l N] [-a] [-u ID [-t FILE]]
 ```
 
 Prints recommendations from the feed based on your current answers.
@@ -14,6 +14,7 @@ Prints recommendations from the feed based on your current answers.
 
 | Option                  | Description                                                  |
 | ----------------------- | ------------------------------------------------------------ |
+| `-v`                    | Verbose mode. Logs to stderr.                                |
 | `--no-ansi`             | Disable colors.                                              |
 | `-f`                    | Force reload of user data. Useful if you just answered a question. |
 | `-F`                    | Force retrieval of question feed.                            |
