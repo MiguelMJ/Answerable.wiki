@@ -33,3 +33,5 @@ You can make Answerable store this information (so you can delete the tags file 
 With the user ID, the program gets your answers using the StackExchange API.
 
 For now, only a maximum of the last 500 answers are retrieved.
+
+**Note**: Too many answers might limit the quality of the recommendations.
