@@ -72,7 +72,7 @@ Answerable will pass to the function the following arguments:
 ##### Observations
 
 - The format of the questions in both arguments are different because the first ones come from the API and the second ones, from the RSS feed.
-- If the user includes [questions that they have not answered](/MiguelMJ/Answerable/wiki/Gettin_user_info#user-answers), the `user_qa` pairs will have the corresponding answers as `None`.
+- If the user includes [questions that they have not answered](/MiguelMJ/Answerable/wiki/Getting_user_info#user-answers), the `user_qa` pairs will have the corresponding answers as `None`.
 
 #### Return
 
