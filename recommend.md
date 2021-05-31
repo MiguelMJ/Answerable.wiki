@@ -5,23 +5,25 @@
 ## Usage
 
 ```bash
-python answerable.py [-v] [--no-ansi] recommend [-f] [-F] [-l N] [-a] [-u ID [-t FILE]]
+python answerable.py [-v] [--no-ansi] recommend [-i] [-f] [-F] [-l N] [-a] [-u ID [-t FILE]]
 ```
 
 Prints recommendations from the feed based on your current answers.
 
 ## Options
 
-| Option                  | Description                                                  |
-| ----------------------- | ------------------------------------------------------------ |
-| `-v`                    | Verbose mode. Logs to stderr.                                |
-| `--no-ansi`             | Disable colors.                                              |
-| `-f`                    | Force reload of user data. Useful if you just answered a question. |
-| `-F`                    | Force retrieval of question feed.                            |
-| `-l N` `--limit N`      | Limit the number of answers recommended. If not present, the whole feed is shown. ** |
-| `-a` `--all`            | Don't use the user tags to filter the feed. If the tags are not saved nor specified with `-t`, this option has no effect. |
-| `-u ID` `--user ID`     | User ID. *                                                   |
-| `-t FILE` `--tags FILE` | Path of the tags file. *                                     |
+| Option                    | Description                                                  |
+| ------------------------- | ------------------------------------------------------------ |
+| `-v`                      | Verbose mode. Logs to stderr.                                |
+| `-i` `--info`             | Print information about the recommendations. Some recommendation models [may not support it](/MiguelMJ/Answerable/wiki/User_defined_models#return). |
+| `--no-ansi`               | Disable colors.                                              |
+| `-f`                      | Force reload of user data. Useful if you just answered a question. |
+| `-F`                      | Force retrieval of question feed.                            |
+| `-l N` `--limit N`        | Limit the number of answers recommended. If not present, the whole feed is shown. ** |
+| `-a` `--all`              | Don't use the user tags to filter the feed. If the tags are not saved nor specified with `-t`, this option has no effect. |
+| `-u ID` `--user ID`       | User ID. *                                                   |
+| `-t FILE` `--tags FILE`   | Path of the tags file. *                                     |
+| `-m MODEL` `-model MODEL` | Specify which [recommendation model](/MiguelMJ/Answerable/wiki/User_defined_models) to use. Defaults to `content_based_1`. |
 
 (*) _Required_ if you have not [saved](/MiguelMJ/Answerable/wiki/save) them yet.
 

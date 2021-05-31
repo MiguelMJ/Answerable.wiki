@@ -1,1 +1,1 @@
-[Code](https://github.com/MiguelMJ/Answerable) | [Wiki](/MiguelMJ/Answerable/wiki/Home)
+[Home](/MiguelMJ/Answerable/wiki/Home) | [Contributing](/MiguelMJ/Answerable/blob/main/CONTRIBUTING.md) | [License](/MiguelMJ/Answerable/blob/main/LICENSE) | [Changelog](/MiguelMJ/Answerable/blob/main/CHANGELOG.md) | [Code](/MiguelMJ/Answerable)

@@ -30,8 +30,6 @@ You can make Answerable store this information (so you can delete the tags file 
 
 ## User answers
 
-With the user ID, the program gets your answers using the StackExchange API.
+With the user ID, the program gets the answers from your profile using the StackExchange API. For now, only a maximum of the last 500 answers are retrieved.
 
-For now, only a maximum of the last 500 answers are retrieved.
-
-**Note**: Too many answers might limit the quality of the recommendations.
+You can also create an `include.txt` file in the root of the project, where each line contains the ID of a question that will be taken into account for the recommendations, even if it has not been answered by the user.
