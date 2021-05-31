@@ -22,4 +22,4 @@ This wiki contains:
    - [Getting user info](/MiguelMJ/Answerable/wiki/Getting_user_info)
 
 3. The guidelines to make your own recommendation system.
-   - [User_defined_models](/MiguelMJ/Answerable/wiki/User_defined_models)
+   - [User defined models](/MiguelMJ/Answerable/wiki/User_defined_models)
